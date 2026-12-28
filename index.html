@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Вера Линден, психолог и коуч</title>
+<style>
+@font-face{font-family:Forum;src:url(assets/forum-cyrillic-400.woff2);unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:Forum;src:url(assets/forum-latin-400.woff2);unicode-range:U+0000-00FF,U+2010-2027}
+@font-face{font-family:Golos;font-weight:400;src:url(assets/golos-text-cyrillic-400.woff2);unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:Golos;font-weight:400;src:url(assets/golos-text-latin-400.woff2);unicode-range:U+0000-00FF,U+2010-2027}
+@font-face{font-family:Golos;font-weight:500;src:url(assets/golos-text-cyrillic-500.woff2);unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:Golos;font-weight:500;src:url(assets/golos-text-latin-500.woff2);unicode-range:U+0000-00FF,U+2010-2027}
+:root{--bordo:#7B1B35;--stena:#6f1631;--vino:#5A1026;--pudra:#F6DDD8;--karamel:#E0AB74}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.55 Golos,sans-serif;color:var(--pudra);background:var(--stena)}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--karamel);outline-offset:4px}
+.hero{position:relative;height:100svh;min-height:600px;max-height:940px;overflow:hidden;background:var(--stena)}
+.foto{position:absolute;right:0;top:0;height:100%;width:max(86%,calc(min(100svh,940px)*1.7778));}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:70% 20%;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%);animation:solnce 2.2s ease-out both}
+@keyframes solnce{from{filter:brightness(.62) saturate(1.1)}to{filter:none}}
+.verh{position:absolute;z-index:2;left:0;right:0;top:0;display:flex;align-items:center;gap:clamp(36px,5vw,90px);padding:24px 64px}
+.logo{display:flex;align-items:center;gap:16px}.logo img{height:60px}
+.logo b{display:block;font:400 34px/1 Forum,serif}.logo span{font-size:16px;line-height:1.3}
+.verh nav{display:flex;gap:28px;font-size:17px;font-weight:500}
+.verh nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.slova{position:absolute;z-index:1;left:64px;top:calc(50% + 40px);transform:translateY(-50%);width:min(520px,38vw)}
+h1{font:400 56px/1.06 Forum,serif;text-wrap:balance}
+.slova p{margin:22px 0 28px;max-width:470px}
+.knopka{display:inline-block;background:var(--karamel);color:var(--vino);font-weight:500;font-size:18px;padding:17px 30px;border-radius:4px}
+.knopka:hover{background:#edbd89}
+.slova small{display:block;margin-top:14px;font-size:16px}
+
+html{scroll-behavior:smooth}p{text-wrap:pretty}.logo b span{font:inherit;display:inline}body{user-select:none;-webkit-user-select:none}input{user-select:text;-webkit-user-select:text}
+button,input,select{font:inherit}button{cursor:pointer}.knopka{border:0}button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--karamel);outline-offset:3px}
+.yaz{background:none;border:0;color:inherit;font-weight:500;padding:0}.yaz:hover{text-decoration:underline;text-underline-offset:6px}
+.mm{display:none;margin-left:auto;position:relative}.mm summary{list-style:none;padding:10px 14px;border:1px solid var(--pudra);border-radius:4px;font-size:16px;font-weight:500}.mm summary::-webkit-details-marker{display:none}
+.mm div{position:absolute;right:0;top:54px;background:var(--pudra);color:var(--vino);border-radius:4px;padding:8px 22px;display:grid;width:200px;z-index:5}.mm div>*{padding:12px 0;text-align:left;font-size:18px}
+.w{max-width:1288px;margin:auto;padding:0 64px;position:relative}section{scroll-margin-top:0}
+h2{font:400 40px/1.12 Forum,serif;text-wrap:balance;margin-bottom:20px}h3{font:400 27px/1.15 Forum,serif}ul{list-style:none;padding:0}
+.dva{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.dva>img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px;display:block}
+.molch{padding:84px 0 110px;background:linear-gradient(var(--stena),#83203c 60%,#a34158)}.molch .dva{grid-template-columns:5fr 7fr}
+.otvet{margin-top:26px;font:400 25px/1.35 Forum,serif;min-height:5.4em}
+.okno{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;transform:skewY(-9deg);margin:30px 0}
+.okno button{min-height:158px;border:0;border-radius:2px;padding:16px;background:rgba(246,190,186,.17);color:var(--pudra);transition:background .5s,color .5s,box-shadow .5s;font-size:18px;line-height:1.35}
+.okno .v{display:block;transform:skewY(9deg)}.okno button:hover{background:rgba(246,190,186,.3)}
+.okno [aria-pressed=true],.okno [aria-pressed=true]:hover{background:#F9C6C0;color:var(--vino);box-shadow:0 0 60px rgba(249,170,165,.45)}
+.obo,.zan{color:var(--vino)}.obo{padding:84px 0 60px;background:linear-gradient(#a34158,#eebab5 120px,#F6DDD8 340px)}.obo p+p{margin-top:16px}
+.shag{color:var(--vino);background:#F6DDD8;padding:56px 0 64px}.shag ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;transform:skewY(-4deg);margin:62px 0 44px}
+.shag li{border-radius:2px;padding:30px 32px 34px;background:#efbdb8}.shag li:nth-child(2){background:#f7cfc8}.shag li:nth-child(3){background:#ffe9e2;box-shadow:0 0 70px #fff3ee}.shag li>div{transform:skewY(4deg)}
+.shag b{font:400 44px/1 Forum,serif;color:#8f1f3e}.shag h3{margin:12px 0 10px}
+.vop{padding:64px 0 80px;background:linear-gradient(var(--stena),#83203c 50%,var(--stena))}.vop .dva{grid-template-columns:5fr 7fr;align-items:start;min-height:440px}
+.vop details{border-bottom:1px solid rgba(246,221,216,.4)}.vop summary{cursor:pointer;list-style:none;padding:18px 44px 18px 0;font:400 25px/1.2 Forum,serif;position:relative}.vop summary::-webkit-details-marker{display:none}
+.vop summary::after{content:"";position:absolute;right:8px;top:23px;width:11px;height:11px;border:solid var(--karamel);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .25s}.vop [open] summary::after{transform:translateY(5px) rotate(225deg)}.vop summary:hover{color:#fff}.vop details p{padding:0 44px 20px 0}
+.zan{padding:56px 0 100px;background:linear-gradient(#F6DDD8 60%,#eebab5)}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:12px}.tri li{display:flex;flex-direction:column;align-items:flex-start;padding:6px 36px}.tri li:first-child{padding-left:0}.tri li+li{border-left:2px solid #dc9c9b}
+.tri p{margin:14px 0 20px;flex:1}.tri b{font:400 27px/1.2 Forum,serif;color:#8f1f3e}.tri a{margin-top:16px;font-weight:500;padding:12px 24px;background:var(--bordo);color:var(--pudra);border-radius:4px}.tri a:hover{background:#94264a}
+.mat{padding:100px 0 40px;background:linear-gradient(#eebab5,#93304c 92px,#7d1c38 260px,var(--stena))}.mat h2{max-width:480px}
+.spis li{margin-bottom:18px}.spis h3{font-size:25px}.spis p{font-size:17px}.spis b{display:block;margin-top:2px;font:400 24px/1.2 Forum,serif;color:#f0c08c}.mat .knopka{margin-top:6px}
+
+.zap{position:relative;overflow:hidden;background:var(--stena);padding:52px 0}.fon{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 60%;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+.forma{width:min(480px,100%)}.forma h2{margin-bottom:12px}label{display:block;margin-top:14px;font-size:17px}input,select{display:block;width:100%;margin-top:5px;height:50px;padding:0 14px;border:0;border-radius:4px;background:var(--pudra);color:var(--vino)}.forma .knopka{margin-top:22px}.itog{margin-top:14px;font-size:16px}
+footer{background:var(--pudra);color:var(--vino);padding:34px 0;font-size:16px}.niz{display:flex;flex-wrap:wrap;gap:8px 36px;margin-top:10px}.niz a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1100px){.verh nav{display:none}.mm{display:block}.foto{right:-30%}.foto img{-webkit-mask-image:linear-gradient(90deg,transparent 28%,#000 62%);mask-image:linear-gradient(90deg,transparent 28%,#000 62%)}.dva,.molch .dva{gap:40px}}
+@media(max-width:900px){.shag ol{gap:12px}.dva,.molch .dva,.tri{grid-template-columns:1fr}.tri li,.tri li:first-child{padding:22px 0}.tri li+li{border-left:0;border-top:2px solid #dc9c9b}}
+@media(max-width:800px){
+.hero{height:auto;max-height:none;min-height:0;padding-bottom:36px}
+.foto{position:relative;width:100%;height:auto;aspect-ratio:3/2.5;display:block;margin-top:74px}
+.foto img{object-position:50% 9%;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 80%,transparent)}
+.verh{padding:16px 20px}.logo img{height:48px}.logo b{font-size:28px}.logo span{font-size:15px}
+.slova{position:relative;left:auto;top:auto;transform:none;width:auto;margin:-6px 20px 0}
+h1{font-size:39px;max-width:320px}.slova p{margin:14px 0 20px;font-size:17px}.knopka{display:block;text-align:center;width:100%;padding-left:8px;padding-right:8px}
+.w{padding:0 20px}h2{font-size:31px}.foto{right:0}.foto img{-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 80%,transparent)}.molch{padding:48px 0 60px}.molch .dva{gap:0}.molch .dva>div:first-child{display:contents}.molch h2{margin-bottom:12px}.otvet{order:3;font-size:22px;margin-top:22px;min-height:6.8em}.okno{grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}.okno button{min-height:128px;padding:10px;font-size:17px}
+.obo{padding:60px 0 40px}.obo .dva,.mat .dva{gap:28px}.shag{padding:20px 0 24px}.shag ol{grid-template-columns:1fr;gap:12px;margin:30px 0}.shag li{padding:22px}.vop{padding:48px 0}.vop .dva{gap:14px;min-height:0;grid-template-columns:1fr}.vop summary{font-size:23px}.zan{padding:36px 0 56px}.mat{padding:64px 0 48px}.mat img{order:-1}
+.zap{padding:40px 0 250px}.fon{object-position:100% 100%;height:auto;top:auto;bottom:0;aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.foto img{animation:none}}
+
+h1,h2,.logo b,.spis b,.otvet{background:linear-gradient(178deg,#fff0d2 8%,#f2c98a 38%,#d99a55 62%,#f7d9a6 92%);-webkit-background-clip:text;background-clip:text;color:transparent!important;padding-bottom:.12em;filter:drop-shadow(0 1px 0 rgba(84,34,12,.85)) drop-shadow(0 7px 12px rgba(50,4,20,.45))}
+.otvet{background:none;color:#fbe3c0!important;filter:none}
+h1{background-image:linear-gradient(104deg,#f0c484 0,#fff3da 26%,#e2a964 50%,#fbe2b4 74%,#d99a55 100%);background-size:180% 100%;animation:zoloto 3.2s .4s ease-out both}
+@keyframes zoloto{from{background-position:100% 0}to{background-position:18% 0}}
+.obo h2,.shag h2,.zan h2,.shag b,.tri b{background:linear-gradient(176deg,#a02c4c 5%,#7B1B35 45%,#4f0c20 78%,#96304c 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:drop-shadow(0 1px 0 #fff6f2) drop-shadow(0 6px 9px rgba(123,27,53,.22))}
+.shag b,.tri b{display:block}.knopka{background:linear-gradient(176deg,#fbdca9,#e3ad70 48%,#cf8f4c);box-shadow:0 1px 0 #ffe9c4 inset,0 10px 22px rgba(50,4,20,.35)}.knopka:hover{background:linear-gradient(176deg,#ffe8c2,#edbd89 48%,#dba05f)}
+
+.obo h2,.shag h2,.zan h2{background:linear-gradient(100deg,#6b1230 0,#8f1f3e 24%,#a5521f 46%,#b0642a 54%,#97283f 74%,#5A1026 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 0 #fff3e6) drop-shadow(0 7px 10px rgba(123,27,53,.28))}
+.shag h3,.shag b,.tri h3,.tri b,.spis h3,.vop summary span{background:linear-gradient(178deg,#fff0d2 5%,#f2c98a 45%,#dda05c 75%,#f7d9a6 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:drop-shadow(0 1px 0 rgba(84,34,12,.8)) drop-shadow(0 5px 9px rgba(50,4,20,.4));padding-bottom:.1em}
+.shag li,.shag li:nth-child(2),.shag li:nth-child(3){color:var(--pudra);box-shadow:0 22px 36px rgba(90,16,38,.28),inset 0 1px 0 rgba(255,225,180,.55)}
+.shag li{background:linear-gradient(150deg,#6a1430,#5A1026)}.shag li:nth-child(2){background:linear-gradient(150deg,#85213f,#6d1531)}.shag li:nth-child(3){background:linear-gradient(150deg,#a53a56,#842040);box-shadow:0 22px 36px rgba(90,16,38,.28),0 0 60px rgba(255,214,170,.75),inset 0 1px 0 rgba(255,225,180,.7)}
+.shag b{font-size:52px}
+.zan .tri{background:linear-gradient(115deg,#5f1129,#7B1B35 45%,#93304c 78%,#7B1B35);color:var(--pudra);border-radius:4px;padding:34px 0 36px;box-shadow:0 26px 44px rgba(90,16,38,.32),inset 0 1px 0 rgba(255,225,180,.55)}
+.zan .tri li,.zan .tri li:first-child{padding:0 36px}.zan .tri li+li{border-left:1px solid #d99a55}
+.tri a,.tri a:hover{background:linear-gradient(176deg,#fbdca9,#e3ad70 48%,#cf8f4c);color:var(--vino);box-shadow:0 1px 0 #ffe9c4 inset,0 8px 16px rgba(50,4,20,.35)}.tri a:hover{filter:brightness(1.08)}
+.dva>img{box-shadow:0 0 0 1px rgba(232,186,120,.75),0 26px 44px rgba(70,8,30,.38)}
+.vop details{border-bottom-color:#d99a55}.itog{color:#fbe3c0}footer{border-top:3px solid #d99a55}
+input,select{box-shadow:0 0 0 1px #d99a55,0 6px 14px rgba(50,4,20,.25)}
+@media(max-width:900px){.zan .tri{padding:8px 0}.zan .tri li,.zan .tri li:first-child{padding:24px 22px}.zan .tri li+li{border-left:0;border-top:1px solid #d99a55}.shag b{font-size:44px}}
+@media(prefers-reduced-motion:reduce){h1{animation:none}}
+</style></head><body>
+<section class="hero">
+<picture class="foto"><source media="(max-width:800px)" srcset="assets/hero-m.webp"><img src="assets/hero.webp" alt="Вера Линден сидит у бордовой стены, на которую падает солнце из окна"></picture>
+<header class="verh"><a class="logo" href="#"><img src="brand/logo.svg" alt=""><div><b><span data-i="0">Вера Линден</span></b><span><span data-i="1">психолог и коуч</span></span></div></a>
+<nav><a href="#obo-mne"><span data-i="2">Обо мне</span></a><a href="#zanyatiya"><span data-i="3">Занятия</span></a><a href="#materialy"><span data-i="4">Материалы</span></a><a href="#zapis"><span data-i="5">Запись</span></a><button type="button" class="yaz" lang="en">English</button></nav><details class="mm"><summary><span data-i="6">Меню</span></summary><div><a href="#obo-mne"><span data-i="7">Обо мне</span></a><a href="#zanyatiya"><span data-i="8">Занятия</span></a><a href="#materialy"><span data-i="9">Материалы</span></a><a href="#zapis"><span data-i="10">Запись</span></a><button type="button" class="yaz" lang="en">English</button></div></details></header>
+<div class="slova"><h1><span data-i="11">Поговорим о&nbsp;том, что&nbsp;вас&nbsp;давно беспокоит</span></h1>
+<p><span data-i="12">Работаю со взрослыми онлайн, лично и в небольших группах, на русском и английском.</span></p>
+<a class="knopka" href="#zapis"><span data-i="13">Записаться на первую встречу</span></a><small><span data-i="14">20 минут, бесплатно. Решите, подхожу&nbsp;ли&nbsp;я&nbsp;вам.</span></small></div>
+</section>
+<main>
+<section class="molch" id="molchat"><div class="w dva">
+<div><h2><span data-i="15">Выберите, что вас волнует</span></h2><p><span data-i="16">Нажмите на свою ситуацию, и я расскажу, с чего мы начнём.</span></p><p class="otvet" aria-live="polite"><span class="o" ><span data-i="17">Проходим ваш обычный день, час за часом, и ищем, на что уходят силы. Часто это то, о чём вы давно себя не спрашивали.</span></span><span class="o" hidden><span data-i="18">Находим место, где разговор обрывается, и готовим один, который вы сможете начать сами.</span></span><span class="o" hidden><span data-i="19">Разбираемся, какого ответа вы боитесь, и пробуем отказать сначала здесь, со мной.</span></span><span class="o" hidden><span data-i="20">Вспоминаем, что вам нравилось, пока не стало некогда, и выбираем, с чего начать уже на этой неделе.</span></span><span class="o" hidden><span data-i="21">Отделяем страх от настоящих рисков и составляем план, в котором первый шаг совсем небольшой.</span></span><span class="o" hidden><span data-i="22">Вспоминаем, когда радость была в последний раз и что тогда было по-другому. Оттуда и начинаем.</span></span></p></div>
+<div class="okno"><button type="button" aria-pressed="true"><span class="v"><span data-i="23">Я устаю, хотя ничего не случилось</span></span></button><button type="button" aria-pressed="false"><span class="v"><span data-i="24">Дома мы почти не разговариваем</span></span></button><button type="button" aria-pressed="false"><span class="v"><span data-i="25">Не умею говорить «нет»</span></span></button><button type="button" aria-pressed="false"><span class="v"><span data-i="26">Дети выросли, а как жить дальше?</span></span></button><button type="button" aria-pressed="false"><span class="v"><span data-i="27">Хочу сменить работу и боюсь</span></span></button><button type="button" aria-pressed="false"><span class="v"><span data-i="28">Всё хорошо, а радости нет</span></span></button></div>
+</div></section>
+<section class="obo" id="obo-mne"><div class="w dva">
+<img src="assets/obo.webp" loading="lazy" width="1200" height="900" alt="Вера Линден говорит с человеком по видеосвязи за ноутбуком у окна">
+<div><h2><span data-i="29">Я больше слушаю, чем советую</span></h2>
+<p><span data-i="30">Меня зовут Вера. Я психолог и коуч, работаю со взрослыми, которые привыкли справляться сами.</span></p>
+<p><span data-i="31">На встрече не будет оценок и готовых рецептов. Я задаю вопросы, вы отвечаете в своём темпе, и вместе мы находим то, что можно изменить.</span></p>
+<p><span data-i="32">Всё, что вы расскажете, останется между нами.</span></p></div>
+</div></section>
+<section class="shag" id="vstrecha"><div class="w"><h2><span data-i="33">Как пройдёт первая встреча</span></h2>
+<ol><li><div><b>1</b><h3><span data-i="34">Вы пишете</span></h3><p><span data-i="35">Оставляете имя и контакт. Причину можно не объяснять.</span></p></div></li><li><div><b>2</b><h3><span data-i="36">Мы выбираем время</span></h3><p><span data-i="37">Я отвечаю сама и предлагаю несколько вариантов, удобных для вас.</span></p></div></li><li><div><b>3</b><h3><span data-i="38">Говорим по видео 20 минут</span></h3><p><span data-i="39">Подойдёт компьютер или телефон, ссылку я пришлю. В конце решаете, продолжать ли.</span></p></div></li></ol></div></section>
+<section class="zan" id="zanyatiya"><div class="w">
+<h2><span data-i="40">Как можно заниматься</span></h2>
+<ul class="tri">
+<li><h3><span data-i="41">Первая встреча</span></h3><p><span data-i="42">20 минут по видео. Рассказываете о своей ситуации и решаете, подхожу ли я вам.</span></p><b><span data-i="43">Бесплатно</span></b><a href="#zapis" data-v="Первая встреча"><span data-i="44">Записаться</span></a></li>
+<li><h3><span data-i="45">Личные встречи</span></h3><p><span data-i="46">50 минут по видео, обычно раз в неделю. После пятой встречи решаем, нужно ли продолжать.</span></p><b><span data-i="47">5 000 ₽ за встречу</span></b><a href="#zapis" data-v="Личные встречи"><span data-i="48">Записаться</span></a></li>
+<li><h3><span data-i="49">Небольшая группа</span></h3><p><span data-i="50">До восьми человек, 90 минут. Одна тема на шесть встреч, состав не меняется.</span></p><b><span data-i="51">2 500 ₽ за встречу</span></b><a href="#zapis" data-v="Небольшая группа"><span data-i="52">Записаться</span></a></li>
+</ul></div></section>
+<section class="mat" id="materialy"><div class="w dva">
+<div><h2><span data-i="53">Если к встрече вы пока не готовы</span></h2>
+<ul class="spis">
+<li><h3><span data-i="54">Дневник на 30 дней</span></h3><p><span data-i="55">Один вопрос в день, десять минут вечером. PDF</span></p><b>900 ₽</b></li>
+<li><h3><span data-i="56">Тетрадь «Мои границы»</span></h3><p><span data-i="57">Упражнения для тех, кому трудно отказывать. PDF</span></p><b>1 200 ₽</b></li>
+<li><h3><span data-i="58">Аудио «Перед трудным разговором»</span></h3><p><span data-i="59">Двадцать минут, чтобы успокоиться и собраться</span></p><b>700 ₽</b></li>
+</ul><a class="knopka" href="#zapis" data-v="Материалы"><span data-i="60">Выбрать материал</span></a></div>
+<img src="assets/materialy.webp" loading="lazy" width="1200" height="900" alt="Бордовый дневник, розовая тетрадь и наушники в солнечном свете">
+</div></section>
+<section class="vop" id="voprosy"><div class="w dva"><div><h2><span data-i="61">Что обычно спрашивают</span></h2><p><span data-i="62">Или о чём стесняются спросить.</span></p></div>
+<div><details name="v" open><summary><span data-i="63">А если я расплачусь?</span></summary><p><span data-i="64">Так бывает часто, и это нормально. Сделаем паузу, торопить вас никто не будет.</span></p></details><details name="v" ><summary><span data-i="65">Можно без камеры?</span></summary><p><span data-i="66">Да. Выключите видео, и будем просто говорить.</span></p></details><details name="v" ><summary><span data-i="67">Кто-нибудь узнает о нашем разговоре?</span></summary><p><span data-i="68">Нет. Встречи я не записываю и никому о них не рассказываю. Исключение одно: если чьей-то жизни угрожает опасность.</span></p></details><details name="v" ><summary><span data-i="69">А если вы мне не подойдёте?</span></summary><p><span data-i="70">Скажите прямо, я не обижусь. Первая встреча бесплатная, и вы ничего не должны.</span></p></details><details name="v" ><summary><span data-i="71">Сколько встреч понадобится?</span></summary><p><span data-i="72">Заранее этого не скажет никто. После пятой встречи посмотрим, что изменилось, и вместе решим, как дальше.</span></p></details></div></div></section>
+<section class="zap" id="zapis"><img class="fon" src="assets/zapis.webp" loading="lazy" alt=""><div class="w">
+<div class="forma"><h2><span data-i="73">Разберём вашу ситуацию</span></h2>
+<p><span data-i="74">Напишите, как вас зовут и куда ответить. Причину можно не объяснять.</span></p>
+<label><span data-i="75">Что вам интересно</span><select name="chto"><option value="Первая встреча">Первая встреча</option><option value="Личные встречи">Личные встречи</option><option value="Небольшая группа">Небольшая группа</option><option value="Материалы">Материалы</option></select></label>
+<div id="slot"><a class="knopka" id="zlink" href="https://irinamaster.com/psy#zapis"><span data-i="76">Оставить заявку</span></a></div>
+<p class="itog"><span data-i="77">Это пример сайта: заявку получит студия «Мастер», а не психолог.</span></p></div></div></section>
+</main>
+<footer><div class="w"><p><span data-i="78">Если вам плохо прямо сейчас, не ждите ответа, звоните 112.</span></p>
+<p><span data-i="79">Это пример сайта. Имя, фото, цены и материалы вымышлены.</span></p>
+<p class="niz"><a href="https://irinamaster.com/"><span data-i="80">← Вернуться на главную</span></a><a href="https://irinamaster.com/"><span data-i="81">Сайт сделан студией «Мастер»</span></a></p></div></footer>
+<script>
+(()=>{const D=document,q=(s,e=D)=>[...e.querySelectorAll(s)],EN=["Vera Linden","psychologist and coach","About","Sessions","Materials","Book","Menu","About","Sessions","Materials","Book","Let’s talk about what has been troubling you","I work with adults online, one to one and in small groups, in Russian and English.","Book a first session","20 minutes, free. See if I am right for you.","Choose what is on your mind","Tap your situation and see where we would begin.","We go through your ordinary day hour by hour and look for where the energy goes. Often it is something you stopped asking yourself about.","We find the point where the conversation breaks off and prepare one that you can start yourself.","We work out which reply you are afraid of, and you practise saying no here first, with me.","We recall what you enjoyed before there was no time for it, and choose where to begin this week.","We separate fear from real risks and make a plan where the first step is a small one.","We recall when you last felt joy and what was different then. That is where we start.","I am tired, though nothing has happened","We hardly talk at home","I cannot say no","The children have grown up. What now?","I want to change jobs and I am scared","Life is fine, but there is no joy","I listen more than I advise","My name is Vera. I am a psychologist and coach for adults who are used to coping on their own.","There is no judgement and there are no ready-made recipes. I ask, you answer at your own pace, and together we find what can change.","Whatever you tell me stays between us.","How the first session goes","You write","Leave your name and a contact. You do not have to explain why.","We choose a time","I reply in person and offer a few times that suit you.","We talk on video for 20 minutes","A computer or a phone will do, I will send the link. At the end you decide whether to go on.","Ways to work together","First session","20 minutes on video. You tell me what is on your mind and decide if I am right for you.","Free","Book","One to one","50 minutes on video, usually once a week. After the fifth session we decide whether to go on.","5,000 ₽ per session","Book","Small group","Up to eight people, 90 minutes. One topic over six sessions, always the same people.","2,500 ₽ per session","Book","If you are not ready to meet yet","A 30-day journal","One question a day, ten minutes in the evening. PDF","Workbook: My Boundaries","Exercises for people who find it hard to refuse. PDF","Audio: Before a Hard Talk","Twenty minutes to calm down and gather yourself","Choose a material","What people usually ask","Or what they are too shy to ask.","What if I cry?","It happens often and it is fine. We will pause, and nobody will rush you.","Can I keep my camera off?","Yes. Turn the video off and we will simply talk.","Will anyone find out what we talked about?","No. I do not record sessions or tell anyone about them. There is one exception: if someone’s life is in danger.","What if you are not right for me?","Just say so, I will not be offended. The first session is free and you owe nothing.","How many sessions will I need?","Nobody can tell in advance. After the fifth session we will look at what has changed and decide together.","Let’s look at your situation","Tell me your name and where to reply. You do not have to explain why.","What are you interested in","Leave a request","This is a sample website: requests go to Master studio, not to a psychologist.","If you are in danger right now, do not wait for a reply, call 112.","This is a sample website. The name, photos, prices and materials are fictional.","← Back to the main page","Website by Master studio"],S=q('[data-i]'),RU={};S.forEach(e=>RU[e.dataset.i]=e.innerHTML);let en=false;
+const op=[['Первая встреча','First session'],['Личные встречи','One to one'],['Небольшая группа','Small group'],['Материалы','Materials']],sel=D.querySelector('select'),mm=D.querySelector('.mm');
+q('.yaz').forEach(b=>b.onclick=()=>{en=!en;D.documentElement.lang=en?'en':'ru';S.forEach(e=>e.innerHTML=en?EN[e.dataset.i]:RU[e.dataset.i]);q('.yaz').forEach(x=>{x.textContent=en?'Русский':'English';x.lang=en?'ru':'en'});[...sel.options].forEach((o,i)=>o.textContent=op[i][en?1:0]);D.title=en?'Vera Linden, psychologist and coach':'Вера Линден, психолог и коуч';D.dispatchEvent(new Event('psy'));mm.open=false});
+const w=q('.okno button'),o=q('.otvet .o');w.forEach((b,i)=>b.onclick=()=>{w.forEach((x,k)=>x.setAttribute('aria-pressed',k==i));o.forEach((x,k)=>x.hidden=k!=i)});
+q('[data-v]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.v}));q('.mm a').forEach(a=>a.addEventListener('click',()=>mm.open=false));
+const zl=D.getElementById('zlink'),kuda=()=>{if(zl)zl.href='https://irinamaster.com/psy?chto='+sel.selectedIndex+'#zapis';D.dispatchEvent(new Event('psy'))};sel.addEventListener('change',kuda);q('[data-v]').forEach(a=>a.addEventListener('click',kuda));
+['contextmenu','dragstart','copy','cut'].forEach(v=>D.addEventListener(v,e=>{if(!(e.target.closest&&e.target.closest('input,textarea')))e.preventDefault()}))})()
+</script></body></html>
